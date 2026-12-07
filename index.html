@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Laboratorios interactivos de Matemática, Unidad 3: funciones lineales, cuadráticas, radicales, polinomiales y generales.">
+  <title>Unidad 3 · Laboratorios de Matemática</title>
+  <style>
+    :root{--navy:#081528;--panel:#101f35;--border:#253b56;--text:#eaf2fd;--muted:#a9bacd;--cyan:#63d4fa;--green:#77edc6}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:var(--text);background:radial-gradient(circle at 10% 0%,#183957 0,transparent 36%),radial-gradient(circle at 100% 10%,#122a48 0,transparent 45%),var(--navy);min-height:100vh}
+    .wrap{max-width:1200px;padding:44px 22px 36px;margin:0 auto}
+    .eyebrow{font-size:12px;letter-spacing:.18em;font-weight:800;color:var(--green);text-transform:uppercase}
+    h1{font-size:clamp(2rem,5vw,3.6rem);margin:12px 0;line-height:1.1;letter-spacing:-.045em}
+    .intro{color:var(--muted);line-height:1.65;max-width:800px;font-size:1.07rem;margin-bottom:30px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .lab{position:relative;display:flex;flex-direction:column;min-height:326px;background:linear-gradient(145deg,rgba(20,42,65,.95),rgba(12,29,48,.96));border:1px solid var(--border);border-radius:22px;padding:23px 25px;color:inherit;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s;overflow:hidden}
+    .lab:hover,.lab:focus-visible{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 14px 32px #0004;outline:none}
+    .lab-top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:1}
+    .number{color:var(--cyan);font-size:13px;letter-spacing:.16em;font-weight:800}
+    .tag{font-size:11px;color:#b9e9f8;background:#17425a;border:1px solid #265c74;border-radius:30px;padding:5px 11px;text-align:center}
+    .mark{font-size:64px;line-height:1;color:#64d8fd;opacity:.25;position:absolute;right:28px;top:72px;font-weight:300}
+    h2{font-size:clamp(1.2rem,2.1vw,1.55rem);margin:56px 0 12px;max-width:96%;letter-spacing:-.025em;line-height:1.3}
+    .lab p{margin:0 0 21px;color:var(--muted);line-height:1.58;font-size:.94rem}
+    .open{margin-top:auto;color:var(--green);font-weight:750;font-size:14px}.open span{padding-left:7px}
+    footer{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:22px;margin-top:38px;color:var(--muted);font-size:12px}
+    .credito-autoria{font-size:11px;font-weight:600;color:#9fbbd5;text-align:right}
+    @media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lab{min-height:285px}}
+    @media(max-width:680px){.wrap{padding:30px 15px}.grid{grid-template-columns:1fr}.lab{min-height:235px;padding:20px}h2{margin-top:36px}footer{justify-content:center;text-align:center}.credito-autoria{text-align:center}}
+      @media(min-width:951px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.lab{grid-column:span 2}.lab:nth-child(4){grid-column:2 / span 2}.lab:nth-child(5){grid-column:4 / span 2}}
+    .mark{font-size:42px;top:65px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">Matemática · Unidad 3 · Funciones</div>
+    <h1>Laboratorios de Matemática</h1>
+    <p class="intro">Cinco herramientas interactivas para explorar y analizar funciones reales. Modifica los parámetros o introduce tus propias funciones, examina los procedimientos matemáticos y relaciona los resultados con sus representaciones gráficas. Selecciona un laboratorio para comenzar.</p>
+    <section class="grid" aria-label="Índice de laboratorios de la Unidad 3">
+      <a class="lab" href="LAB_07_Funciones_Lineales.html" aria-label="Abrir Explorador de funciones lineales">
+        <div class="lab-top"><span class="number">LAB 07</span><span class="tag">Lineales</span></div>
+        <div class="mark" aria-hidden="true">y = mx + b</div>
+        <h2>Explorador de funciones lineales</h2>
+        <p>Modifica la pendiente y la ordenada en el origen; interpreta el dominio, rango, cortes con los ejes y el triángulo de pendiente.</p>
+        <span class="open">Abrir laboratorio <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="lab" href="LAB_08_Funciones_Cuadraticas.html" aria-label="Abrir Explorador de funciones cuadráticas">
+        <div class="lab-top"><span class="number">LAB 08</span><span class="tag">Cuadráticas</span></div>
+        <div class="mark" aria-hidden="true">x²</div>
+        <h2>Explorador de funciones cuadráticas</h2>
+        <p>Explora los coeficientes de una parábola, su vértice, eje de simetría, raíces reales y extremos absolutos.</p>
+        <span class="open">Abrir laboratorio <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="lab" href="LAB_09_Funciones_Radicales.html" aria-label="Abrir Explorador de funciones radicales">
+        <div class="lab-top"><span class="number">LAB 09</span><span class="tag">Radicales</span></div>
+        <div class="mark" aria-hidden="true">√x</div>
+        <h2>Explorador de funciones radicales</h2>
+        <p>Analiza la raíz cuadrada, las restricciones del dominio, el rango y las transformaciones de la gráfica.</p>
+        <span class="open">Abrir laboratorio <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="lab" href="LAB_10_Funciones_Polinomiales.html" aria-label="Abrir Explorador de funciones polinomiales">
+        <div class="lab-top"><span class="number">LAB 10</span><span class="tag">Polinomiales</span></div>
+        <div class="mark" aria-hidden="true">x³ / x⁴</div>
+        <h2>Explorador de funciones polinomiales</h2>
+        <p>Estudia polinomios de tercer y cuarto grado, sus raíces, puntos críticos y extremos locales o absolutos.</p>
+        <span class="open">Abrir laboratorio <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="lab" href="LAB_11_Desarrollador_General_de_Funciones.html" aria-label="Abrir Desarrollador general de funciones">
+        <div class="lab-top"><span class="number">LAB 11</span><span class="tag">Funciones generales</span></div>
+        <div class="mark" aria-hidden="true">f(x)</div>
+        <h2>Desarrollador general de funciones</h2>
+        <p>Introduce tus propias funciones y analiza el dominio, rango, cortes, puntos críticos, asíntotas y procedimientos algebraicos cuando corresponda.</p>
+        <span class="open">Abrir laboratorio <span aria-hidden="true">↗</span></span>
+      </a>
+    </section>
+    <footer><span>Laboratorios 07–11 · Matemática · Unidad 3</span><span class="credito-autoria">Desarrollado por: Ing. Carlos R. Guffantte S., Mgs.</span></footer>
+  </main>
+</body>
+</html>
