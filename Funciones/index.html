@@ -30,6 +30,16 @@
     @media(max-width:680px){.wrap{padding:30px 15px}.grid{grid-template-columns:1fr}.lab{min-height:235px;padding:20px}h2{margin-top:36px}footer{justify-content:center;text-align:center}.credito-autoria{text-align:center}}
       @media(min-width:951px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.lab{grid-column:span 2}}
     .mark{font-size:42px;top:65px}
+  
+    .lab,.lab-top,.lab-top > * {min-width:0}
+    .lab-top {flex-wrap:wrap}
+    .lab h2,.lab p,.tag {overflow-wrap:anywhere}
+    @media(max-width:680px){
+      .grid {grid-template-columns:minmax(0,1fr)}
+      .lab {min-height:0}
+      .mark {position:static;align-self:flex-end;line-height:1;margin-top:8px;font-size:34px;max-width:100%;overflow-wrap:anywhere}
+      .lab h2 {margin:10px 0 12px}
+    }
   </style>
 </head>
 <body>
